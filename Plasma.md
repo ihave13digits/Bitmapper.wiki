@@ -1,0 +1,5 @@
+Flare
+
+Flame
+
+Fire
