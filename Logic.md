@@ -1,15 +1,15 @@
-Wire
+Wire - Not Implemented
 
-Gold Wire
+Gold Wire - Not Implemented
 
-OR
+OR - Not Implemented
 
-XOR
+XOR - Not Implemented
 
-XNOR
+XNOR - Not Implemented
 
-NOT
+NOT - Not Implemented
 
-AND
+AND - Not Implemented
 
-NAND
+NAND - Not Implemented
