@@ -1,6 +1,8 @@
-## Wire - carries a binary current
+## Wire
+Carries a binary current
 
-## Gold Wire - carries a binary current
+## Gold Wire
+Carries a binary current
 
 ## OR
 Compares inputs (north, south) and outputs (east, west)
