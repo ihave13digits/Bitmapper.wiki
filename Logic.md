@@ -8,19 +8,19 @@ Carries a binary current
 Compares inputs (north, south) and outputs (east, west)
 
 ## XOR
-# Not Implemented
+Not Implemented
 Compares inputs (north, south) and outputs (east, west)
 
 ## XNOR
-# Not Implemented
+Not Implemented
 Compares inputs (north, south) and outputs (east, west)
 
 ## NOT
-# Not Implemented
+Compares inputs (north, south) and outputs (east, west)
 
 ## AND
 Compares inputs (north, south) and outputs (east, west)
 
 ## NAND
-# Not Implemented
+Not Implemented
 Compares inputs (north, south) and outputs (east, west)
