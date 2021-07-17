@@ -1,17 +1,26 @@
-Frog - Not Implemented
+## Frog
+Not Implemented
 
-Toad - Not Implemented
+## Toad
+Not Implemented
 
-Mouse - Not Implemented
+## Mouse
+Not Implemented
 
-Mole
+## Mole
+Burrows in the ground
 
-Rat - Not Implemented
+## Rat
+Not Implemented
 
-Hedgehog - Not Implemented
+## Hedgehog
+Not Implemented
 
-Snake - Not Implemented
+## Snake
+Not Implemented
 
-Bird - Not Implemented
+## Bird
+Not Implemented
 
-Bat - Not Implemented
+## Bat
+Not Implemented
