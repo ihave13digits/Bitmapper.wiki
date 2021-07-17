@@ -1,17 +1,17 @@
-Jade
+## Jade
 
-Ruby
+## Ruby
 
-Amber
+## Amber
 
-Lapis
+## Lapis
 
-Topaz
+## Topaz
 
-Diamond
+## Diamond
 
-Emerald
+## Emerald
 
-Amethyst
+## Amethyst
 
-Sapphire
+## Sapphire
