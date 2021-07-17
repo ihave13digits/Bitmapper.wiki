@@ -1,6 +1,6 @@
-Wire - Not Implemented
+Wire - carries a binary current
 
-Gold Wire - Not Implemented
+Gold Wire - carries a binary current
 
 OR - Not Implemented
 
