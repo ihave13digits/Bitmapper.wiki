@@ -1,5 +1,5 @@
-Flare
+## Flare
 
-Flame
+## Flame
 
-Fire
+## Fire
