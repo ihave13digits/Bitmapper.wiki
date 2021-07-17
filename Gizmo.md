@@ -1,15 +1,15 @@
-Axle (Left)
+## Axle (Left)
 
-Axle (Right)
+## Axle (Right)
 
-Conveyor (Left)
+## Conveyor (Left)
 
-Conveyor (Right)
+## Conveyor (Right)
 
-Piston (Up)
+## Piston (Up)
 
-Piston (Down)
+## Piston (Down)
 
-Piston (Left)
+## Piston (Left)
 
-Piston (Right)
+## Piston (Right)
