@@ -1,9 +1,9 @@
-Air
+## Air
 
-Steam
+## Steam
 
-Thin Smoke
+## Thin Smoke
 
-Smoke
+## Smoke
 
-Thick Smoke
+## Thick Smoke
