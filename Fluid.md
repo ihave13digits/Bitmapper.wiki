@@ -2,8 +2,8 @@
 
 ## Brine
 
-Interactions:
-    Air - Brine=Salt
+### Interactions:
+* Air - Brine=Salt
 
 ## Milk
 
@@ -13,12 +13,13 @@ Interactions:
 
 ## Water
 
-Interactions:
-    Grass - Water=Air
-    Snow  - Water=Ice
-    Salt  - Salt=Brine, Water=Air
-    Lava  - Lava=Obsidian, Water=Steam
-    Flare - Flare=Air
-    Flame - Flame=Air
-    Fire  - Fire = Air
-    Ember - Ember=Charcoal
+### Interactions:
+
+* Grass - Water=Air
+* Snow  - Water=Ice
+* Salt  - Salt=Brine, Water=Air
+* Lava  - Lava=Obsidian, Water=Steam
+* Flare - Flare=Air
+* Flame - Flame=Air
+* Fire  - Fire = Air
+* Ember - Ember=Charcoal
