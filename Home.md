@@ -2,5 +2,5 @@ Welcome to the Bitmapper wiki!
 
 > Bitmapper is a cellular automata based game that focuses on creativity and nature.
 > The world is procedurally generated, and options are available for the player to
-> tweak to make the perfect world.
-
+> tweak to make the perfect world.  Take [control](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls) of the player and discover
+> all the wonderful [tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles) Bitmapper has to offer!
