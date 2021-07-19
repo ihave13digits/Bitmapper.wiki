@@ -1,5 +1,7 @@
 # Tile Index
 
+## [Home](https://github.com/ihave13digits/Bitmapper/wiki/Home)
+
 * [Critter](https://github.com/ihave13digits/Bitmapper/wiki/Critter)
 * [Fluid](https://github.com/ihave13digits/Bitmapper/wiki/Fluid)
 * [Fume](https://github.com/ihave13digits/Bitmapper/wiki/Fume)
