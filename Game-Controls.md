@@ -5,6 +5,6 @@
 * A - Move Left
 * D - Move Right
 * 1-9 - Select Hotbar
-* Tab - Inventory (Left Click To Set Hotbar Item)
-* Esc - Pause (Enter To Step World Updates)
+* Tab - Opens Inventory (Pauses Game)
+* Esc - Pause Game
 * Left Mouse - Use Hotbar Selection
