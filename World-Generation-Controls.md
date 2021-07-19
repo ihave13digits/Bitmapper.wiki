@@ -1,5 +1,7 @@
 # World Generation Controls
 
+## [All Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
+
 * W - Changes World Parameter Index
 * S - Changes World Parameter Index
 * A - Changes World Parameter Value
