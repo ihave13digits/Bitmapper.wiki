@@ -10,7 +10,7 @@ Not Implemented
 Not Implemented
 
 ## Mole
-Burrows in the ground with a large chance to move left or right and a small chance to move up or down
+> Burrows in the ground with a large chance to move left or right and a small chance to move up or down
 
 ## Rat
 Not Implemented
