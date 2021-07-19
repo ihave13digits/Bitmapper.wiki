@@ -1,6 +1,7 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
 ## Air
+> Air dries Muck into Soil, Mud into Dirt, and Brine into Salt if those tiles are under a tile of Air
 
 ## Steam
 
