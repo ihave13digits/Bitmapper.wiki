@@ -2,6 +2,8 @@
 
 ## [All Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
 
+## Controls
+
 * W - Levitate
 * S - Drop Through (Planks)
 * A - Move Left
