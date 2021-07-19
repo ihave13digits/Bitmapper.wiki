@@ -2,6 +2,8 @@
 
 ## [All Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
 
+## Controls
+
 * G - Toggle Chunk Grid
 * Q - Decrease Grid Subdivision
 * E - Increase Grid Subdivision
