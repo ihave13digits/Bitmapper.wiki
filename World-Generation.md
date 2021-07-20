@@ -6,6 +6,8 @@
 
 #### Tile
 
+> The material to be placed in the world
+
 #### Mode
 
 ###### Adding
