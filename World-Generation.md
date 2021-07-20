@@ -6,10 +6,6 @@
 
 ## Parameters
 
-#### Tile
-
-> The material to be placed in the world
-
 #### Mode
 
 ###### Adding
@@ -28,41 +24,67 @@
 
 > Deposit mode is similar Expand mode, but will overwrite existing tiles
 
+
+
+#### Tile
+
+> The material to be placed in the world
+
+
+
 #### Density
 
 > The density at whoch tiles are placed (1-100%)
+
+
 
 #### Iterations
 
 > How many times to repeat the current Generation Step
 
+
+
 #### Minimum X
 
 > The leftmost boundary to operate on
+
+
 
 #### Maximum X
 
 > The rightmost boundary to operate on
 
+
+
 #### Minimum Y
 
 > The highest boundary to operate on
+
+
 
 #### Maximum Y
 
 > The lowest boundary to operate on
 
+
+
 #### Probability N
 
 > The chance in which a tile will be placed (1-100%)
+
+
 
 #### Probability S
 
 > The chance in which a tile will be placed (1-100%)
 
+
+
 #### Probability E
 
 > The chance in which a tile will be placed (1-100%)
+
+
 
 #### Probability W
 
