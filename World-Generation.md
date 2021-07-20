@@ -34,7 +34,7 @@
 
 #### Density
 
-> The density at whoch tiles are placed (1-100%)
+> The density at which tiles are placed (1-100%)
 
 
 
