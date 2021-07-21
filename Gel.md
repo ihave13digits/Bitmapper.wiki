@@ -10,7 +10,8 @@
 
 ## Muck
 
-Muck will become Soil when exposed to Air
+> Muck will become Soil when exposed to Air
 
 ## Mud
-Mud will become Dirt when exposed to Air
+
+> Mud will become Dirt when exposed to Air
