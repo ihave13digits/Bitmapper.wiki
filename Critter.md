@@ -1,16 +1,16 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
 ## Frog
-Not Implemented
+> Frogs hop around and like to show off their legs when they do so
 
 ## Toad
-Not Implemented
+> Toads hop around and like to show off their legs when they do so
 
 ## Mouse
 Not Implemented
 
 ## Mole
-> Burrows in the ground with a large chance to move left or right and a small chance to move up or down
+> Moles burrow in the ground with a large chance to move left or right and a small chance to move up or down
 
 ## Rat
 Not Implemented
