@@ -18,5 +18,5 @@
 
 * Left Mouse - Use Hotbar Selection
 
-* Ctrl+x - Lock X-Axis
-* Ctrl+y - Lock Y-Axis
+* Ctrl+X - Lock X-Axis
+* Ctrl+Y - Lock Y-Axis
