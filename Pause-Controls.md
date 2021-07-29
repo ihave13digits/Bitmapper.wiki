@@ -5,8 +5,8 @@
 ## Controls
 
 * G - Toggle Chunk Grid
-* Q - Decrease Grid Subdivision
-* E - Increase Grid Subdivision
+* Left - Decrease Grid Subdivision
+* Right - Increase Grid Subdivision
 * 1-9 - Select Hotbar
 * Esc - Unpause
 * Tab - Open Inventory
