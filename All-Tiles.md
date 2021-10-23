@@ -4,6 +4,7 @@
 
 * [Critter](https://github.com/ihave13digits/Bitmapper/wiki/Critter)
 * [Boom](https://github.com/ihave13digits/Bitmapper/wiki/Boom)
+* [Egg](https://github.com/ihave13digits/Bitmapper/wiki/Egg)
 * [Fluid](https://github.com/ihave13digits/Bitmapper/wiki/Fluid)
 * [Fume](https://github.com/ihave13digits/Bitmapper/wiki/Fume)
 * [Gas](https://github.com/ihave13digits/Bitmapper/wiki/Gas)
