@@ -6,6 +6,8 @@ Carries a binary current
 ## Gold Wire
 Carries a binary current
 
+## Sensor
+
 ## OR
 Compares inputs (north, south) and outputs (east, west)
 
