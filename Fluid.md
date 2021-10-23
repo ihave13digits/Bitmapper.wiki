@@ -7,6 +7,8 @@
 ### Interactions:
 * Air - Brine=Salt
 
+## Mercury
+
 ## Milk
 
 ## Oil
@@ -25,3 +27,5 @@
 * Flame - Flame=Air
 * Fire  - Fire = Air
 * Ember - Ember=Charcoal
+
+## Wine
