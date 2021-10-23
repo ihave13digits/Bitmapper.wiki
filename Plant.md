@@ -18,6 +18,12 @@
 ## Leaves
 > Leaves are sprouted from Sticks and Leaves, and will extend up to 2 tiles up and 1 tile down
 
+## Old Leaves
+
+## Dry Leaves
+
+## Dead Leaves
+
 ## Grass
 > Grass grows on Dirt and Soil, but will become Dirt if it is covered by Lava
 
