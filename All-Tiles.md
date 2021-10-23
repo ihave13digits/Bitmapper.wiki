@@ -12,6 +12,7 @@
 * [Gizmo](https://github.com/ihave13digits/Bitmapper/wiki/Gizmo)
 * [Grain](https://github.com/ihave13digits/Bitmapper/wiki/Grain)
 * [Logic](https://github.com/ihave13digits/Bitmapper/wiki/Logic)
+* [Loose](https://github.com/ihave13digits/Bitmapper/wiki/Loose)
 * [Metal](https://github.com/ihave13digits/Bitmapper/wiki/Metal)
 * [Plant](https://github.com/ihave13digits/Bitmapper/wiki/Plant)
 * [Plasma](https://github.com/ihave13digits/Bitmapper/wiki/Plasma)
