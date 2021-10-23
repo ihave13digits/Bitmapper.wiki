@@ -14,6 +14,7 @@
 * [Logic](https://github.com/ihave13digits/Bitmapper/wiki/Logic)
 * [Loose](https://github.com/ihave13digits/Bitmapper/wiki/Loose)
 * [Metal](https://github.com/ihave13digits/Bitmapper/wiki/Metal)
+* [Ore](https://github.com/ihave13digits/Bitmapper/wiki/Ore)
 * [Plant](https://github.com/ihave13digits/Bitmapper/wiki/Plant)
 * [Plasma](https://github.com/ihave13digits/Bitmapper/wiki/Plasma)
 * [Platform](https://github.com/ihave13digits/Bitmapper/wiki/Platform)
