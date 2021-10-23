@@ -5,8 +5,8 @@ Welcome to the Bitmapper wiki!
 
 
 
-* [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
+## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
-* [Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
+## [Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
 
-* [World Generation](https://github.com/ihave13digits/Bitmapper/wiki/World-Generation)
+## [World Generation](https://github.com/ihave13digits/Bitmapper/wiki/World-Generation)
