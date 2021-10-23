@@ -4,6 +4,8 @@
 
 ## Bone
 
+## Caldera
+
 ## Charred Wood
 
 ## Clay
@@ -17,6 +19,8 @@
 ## Ice
 
 ## Limestone
+
+## Mantle
 
 ## Obsidian
 
