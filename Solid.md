@@ -1,31 +1,31 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
-## Charred Wood
-
-## Ice
-
-## Dirt
-
-## Soil
-
-## Clay
+## Asbestos
 
 ## Bone
 
+## Charred Wood
+
+## Clay
+
+## Dirt
+
 ## Fossil
-
-## Slate
-
-## Asbestos
-
-## Obsidian
-
-## Stone
 
 ## Granite
 
+## Ice
+
 ## Limestone
 
+## Obsidian
+
 ## Sandstone
+
+## Slate
+
+## Soil
+
+## Stone
 
 ## Wood
