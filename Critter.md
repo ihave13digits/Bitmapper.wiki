@@ -10,7 +10,7 @@
 Not Implemented
 
 ## Mole
-> Moles burrow in the ground with a large chance to move left or right and a small chance to move up or down.
+> Moles burrow in the ground and follow the Grass line.  A Mole will get stuck if it has no Grass to lead their way.
 
 ## Rat
 Not Implemented
