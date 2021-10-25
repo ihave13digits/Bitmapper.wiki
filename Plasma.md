@@ -3,16 +3,16 @@
 ## Arc
 Chance to spawn Spark
 
-## Flare
-Small chance to spawn Fire
+## Fire
+Chance to spawn Flame
 Small Chance to spawn Spark
 
 ## Flame
 Chance to spawn Flare
 Small Chance to spawn Spark
 
-## Fire
-Chance to spawn Flame
+## Flare
+Small chance to spawn Fire
 Small Chance to spawn Spark
 
 ## Spark
