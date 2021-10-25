@@ -1,22 +1,22 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
-## Platinum
-
-## Gold
-
-## Silver
+## Cobalt
 
 ## Copper
 
-## Lead
-
-## Tin
+## Gold
 
 ## Iron
 
-## Cobalt
+## Lead
 
 ## Nickel
+
+## Platinum
+
+## Silver
+
+## Tin
 
 ## Titanium
 
