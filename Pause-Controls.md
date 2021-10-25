@@ -10,5 +10,5 @@
 * 1-9 - Select Hotbar
 * Esc - Unpause
 * Tab - Open Inventory
-* Space - Step World Updates
+* Enter - Step World Updates
 * Left Click - Use Hotbar Selection
