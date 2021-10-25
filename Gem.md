@@ -1,19 +1,19 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
-## Jade
-
-## Ruby
-
 ## Amber
 
-## Lapis
-
-## Topaz
+## Amethyst
 
 ## Diamond
 
 ## Emerald
 
-## Amethyst
+## Jade
+
+## Lapis
+
+## Ruby
 
 ## Sapphire
+
+## Topaz
