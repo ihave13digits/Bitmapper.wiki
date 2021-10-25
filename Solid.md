@@ -29,5 +29,3 @@
 ## Soil
 
 ## Stone
-
-## Wood
