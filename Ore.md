@@ -1,22 +1,22 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
-## Platinum Ore
-
-## Gold Ore
-
-## Silver Ore
-
 ## Copper Ore
-
-## Lead Ore
-
-## Tin Ore
-
-## Iron Ore
 
 ## Cobalt Ore
 
+## Gold Ore
+
+## Iron Ore
+
+## Lead Ore
+
 ## Nickel Ore
+
+## Platinum Ore
+
+## Silver Ore
+
+## Tin Ore
 
 ## Titanium Ore
 
