@@ -10,6 +10,7 @@
 * [Gas](https://github.com/ihave13digits/Bitmapper/wiki/Gas)
 * [Gel](https://github.com/ihave13digits/Bitmapper/wiki/Gel)
 * [Gem](https://github.com/ihave13digits/Bitmapper/wiki/Gem)
+* [Geo](https://github.com/ihave13digits/Bitmapper/wiki/Geo)
 * [Gizmo](https://github.com/ihave13digits/Bitmapper/wiki/Gizmo)
 * [Grain](https://github.com/ihave13digits/Bitmapper/wiki/Grain)
 * [Logic](https://github.com/ihave13digits/Bitmapper/wiki/Logic)
