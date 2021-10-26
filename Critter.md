@@ -16,10 +16,10 @@ Not Implemented
 > Moles burrow in the ground and follow the Grass line.  A Mole will get stuck if it has no Grass to lead their way.
 
 ## Mouse
-> Mice follow the grass line.
+> Mice are tiny critters, and only like to follow the grass line.
 
 ## Rat
-> Rats follow the grass line.
+> Rats are tiny critters, and only like to follow the grass line.
 
 ## Snake
 Not Implemented
