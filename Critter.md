@@ -23,3 +23,6 @@ Not Implemented
 
 ## Snake
 Not Implemented
+
+## Toad
+> Toads hop around and like to show off their legs when they do so.  They can hop 3 tiles up and 1 tile left or right.
