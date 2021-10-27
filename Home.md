@@ -11,4 +11,6 @@ Welcome to the Bitmapper wiki!
 
 ## [World Generation](https://github.com/ihave13digits/Bitmapper/wiki/World-Generation)
 
+## [Dimensions](https://github.com/ihave13digits/Bitmapper/wiki/Dimensions)
+
 ## [Discord](https://discord.gg/e8D6EGaxnW)
