@@ -9,6 +9,8 @@ Welcome to the Bitmapper wiki!
 
 ## [Controls](https://github.com/ihave13digits/Bitmapper/wiki/All-Controls)
 
+## [Blueprints](https://github.com/ihave13digits/Bitmapper/wiki/Blueprints)
+
 ## [World Generation](https://github.com/ihave13digits/Bitmapper/wiki/World-Generation)
 
 ## [Dimensions](https://github.com/ihave13digits/Bitmapper/wiki/Dimensions)
