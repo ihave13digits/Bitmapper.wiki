@@ -9,4 +9,4 @@
 * G - Toggle Grid
 * 1-9 - Select Hotbar
 * Esc - Pause
-* Left Click - Use Hotbar Selection
+* Left Click - Use Hotbar Selection, Select Tile
