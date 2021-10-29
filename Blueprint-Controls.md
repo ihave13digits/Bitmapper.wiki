@@ -4,8 +4,8 @@
 
 * W - Scroll Inventory
 * S - Scroll Inventory
-* A - Decrease Grid Subdivision
-* D - Increase Grid Subdivision
+* A/Left - Decrease Grid Subdivision
+* D/Right - Increase Grid Subdivision
 * G - Toggle Grid
 * 1-9 - Select Hotbar
 * Esc - Pause
