@@ -12,3 +12,4 @@
 * Tab - Open Inventory
 * Enter - Step World Updates
 * Left Click - Use Hotbar Selection
+* Ctrl+V - Paste Blueprint
