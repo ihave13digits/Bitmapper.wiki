@@ -20,3 +20,4 @@
 
 * Ctrl+X - Lock X-Axis
 * Ctrl+Y - Lock Y-Axis
+* Ctrl+V - Paste Blueprint
