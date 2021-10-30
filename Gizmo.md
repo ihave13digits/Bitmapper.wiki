@@ -1,25 +1,16 @@
 ## [All Tiles](https://github.com/ihave13digits/Bitmapper/wiki/All-Tiles)
 
 ## Axle (Left)
-> Rotates any Solid or Gizmo type block counter-clockwise around the axle
+> Rotates any Solid or Gizmo type tile counter-clockwise around the axle
 
 ## Axle (Right)
-> Rotates any Solid or Gizmo type block clockwise around the axle
+> Rotates any Solid or Gizmo type tile clockwise around the axle
 
 ## Conveyor (Left)
-> Shifts any Solid or Gizmo type block left
+> Shifts any Solid or Gizmo type tile left
 
 ## Conveyor (Right)
-> Shifts any Solid or Gizmo type block right
+> Shifts any Solid or Gizmo type tile right
 
 ## Piston (Up)
-> Shifts any Solid or Gizmo type block up
-
-## Piston (Down)
-> Shifts any Solid or Gizmo type block down
-
-## Piston (Left)
-> Shifts any Solid or Gizmo type block left
-
-## Piston (Right)
-> Shifts any Solid or Gizmo type block right
+> Shifts up to 3 tiles up, down, left, or right, if an active Wire or Gold Wire is on the opposing side
