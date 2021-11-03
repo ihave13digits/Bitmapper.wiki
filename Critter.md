@@ -6,6 +6,9 @@ Not Implemented
 ## Bird
 Not Implemented
 
+## Fish
+> Fish swim around in Brine and Water and like to show off their taips when they do so.
+
 ## Frog
 > Frogs hop around and like to show off their legs when they do so.  They can hop 3 tiles up and 1 tile left or right.
 
