@@ -31,6 +31,8 @@
 
 * Lava - Gravel=Lava
 
+## Prickly Pear
+
 ## Salt
 
 ### Interactions
