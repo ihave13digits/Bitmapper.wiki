@@ -9,6 +9,8 @@
 ### Interactions:
 * Air - Brine=Salt
 
+## Magma
+
 ## Mercury
 
 ## Milk
