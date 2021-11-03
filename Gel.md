@@ -12,8 +12,6 @@
 
 > Lava will become Obsidian it a neighboring tile is water.  If it falls on Grass or Moss, they will become Dirt.
 
-## Magma
-
 ## Muck
 
 > Muck will become Soil when exposed to Air
@@ -22,4 +20,8 @@
 
 > Mud will become Dirt when exposed to Air
 
+## Quicksand
+
 ## Slag
+
+## Slime
