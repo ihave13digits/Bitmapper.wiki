@@ -10,3 +10,4 @@
 * 1-9 - Select Hotbar
 * Esc - Pause
 * Left Click - Use Hotbar Selection, Select Tile
+* Shift + Left Click - Floodfill Hotbar Selection
