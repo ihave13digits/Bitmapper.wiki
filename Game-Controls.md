@@ -17,6 +17,7 @@
 * Esc - Pause Game
 
 * Left Mouse - Use Hotbar Selection
+* Mouse Wheel - Scroll Hotbar
 
 * Ctrl+X - Lock X-Axis
 * Ctrl+Y - Lock Y-Axis
