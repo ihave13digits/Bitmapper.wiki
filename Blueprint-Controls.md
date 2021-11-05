@@ -2,8 +2,8 @@
 
 ## Controls
 
-* W - Scroll Inventory
-* S - Scroll Inventory
+* W/Mouse Wheel - Scroll Inventory
+* S/Mouse Wheel - Scroll Inventory
 * A/Left - Decrease Grid Subdivision
 * D/Right - Increase Grid Subdivision
 * G - Toggle Grid
