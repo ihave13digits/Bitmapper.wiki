@@ -26,4 +26,5 @@
 * mp int
 * MP int
 * season string
+* weather float
 * time float
