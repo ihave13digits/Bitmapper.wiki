@@ -31,7 +31,7 @@
 * mouse
 * weather
 * index
-* type int(tile)
+* type string(tile)
 * int int(index 1-7)
 * float int(index 1-7)
 
@@ -45,8 +45,8 @@
 * JP int(value)
 * mp int(value)
 * MP int(value)
-* season string
-* weather float(value)
+* season string(season)
+* weather float(value 0.0-1.0)
 * time float(value 0.0-1.0)
 * tick int(value 1-60)
 * day int(value 0-360)
