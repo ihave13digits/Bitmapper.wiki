@@ -52,6 +52,14 @@
 * day int(value 0-360)
 * year int(value)
 
+### collision
+
+* gas
+* fume
+* fluid
+* gel
+* grain
+
 ### toggle
 
 * creative
