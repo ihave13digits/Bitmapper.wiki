@@ -11,6 +11,9 @@ Welcome to the Bitmapper wiki!
 
 ## [Blueprints](https://github.com/ihave13digits/Bitmapper/wiki/Blueprints)
 
+## [Command Line](https://github.com/ihave13digits/Bitmapper/wiki/Command-Line)
+
+
 ## [World Generation](https://github.com/ihave13digits/Bitmapper/wiki/World-Generation)
 
 ## [Dimensions](https://github.com/ihave13digits/Bitmapper/wiki/Dimensions)
