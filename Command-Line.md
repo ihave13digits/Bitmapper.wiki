@@ -5,6 +5,9 @@
 ## Commands
 
 ### teleport int(x) int(y)
+> Moves the player to coordinates.
+
+### warp int(x) int(y)
 > Adds the coordinate values to the player's position.
 
 ### swap int(index) int(index)
