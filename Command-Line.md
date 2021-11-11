@@ -29,6 +29,7 @@
 * JP
 * mp
 * MP
+* reach
 * time
 * tick
 * mouse
@@ -48,6 +49,7 @@
 * JP int(value)
 * mp int(value)
 * MP int(value)
+* reach int(value)
 * season string(season)
 * weather float(value 0.0-1.0)
 * time float(value 0.0-1.0)
