@@ -5,6 +5,7 @@
 ## Controls
 
 * G - Toggle Chunk Grid
+* C - Open Command Line
 * A/Left - Decrease Grid Subdivision
 * D/Right - Increase Grid Subdivision
 * 1-9 - Select Hotbar
