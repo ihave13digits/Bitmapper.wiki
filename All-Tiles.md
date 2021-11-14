@@ -2,8 +2,8 @@
 
 ## [Home](https://github.com/ihave13digits/Bitmapper/wiki/Home)
 
-* [Critter](https://github.com/ihave13digits/Bitmapper/wiki/Critter)
 * [Boom](https://github.com/ihave13digits/Bitmapper/wiki/Boom)
+* [Critter](https://github.com/ihave13digits/Bitmapper/wiki/Critter)
 * [Egg](https://github.com/ihave13digits/Bitmapper/wiki/Egg)
 * [Fluid](https://github.com/ihave13digits/Bitmapper/wiki/Fluid)
 * [Fume](https://github.com/ihave13digits/Bitmapper/wiki/Fume)
