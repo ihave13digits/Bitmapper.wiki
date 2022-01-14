@@ -2,6 +2,8 @@
 
 ## [Home](https://github.com/ihave13digits/Bitmapper/wiki/Home)
 
+> In Bitmapper, tiles are organized into categories.
+
 * [Boom](https://github.com/ihave13digits/Bitmapper/wiki/Boom)
 * [Critter](https://github.com/ihave13digits/Bitmapper/wiki/Critter)
 * [Egg](https://github.com/ihave13digits/Bitmapper/wiki/Egg)
