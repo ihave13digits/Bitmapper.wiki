@@ -12,7 +12,7 @@
 ## Mildly Compressed Air
 > Mildly Compressed Air will push tiles around, unless it's confined in a 2 or more tile thick wall.
 
-[![Compressed Air](https://img.youtube.com/vi/6JRwSe4fh2A/default.jpg)](https://youtu.be/6JRwSe4fh2A)
+[![Compressed Air](https://img.youtube.com/vi/6JRwSe4fh2A/0.jpg)](https://youtu.be/6JRwSe4fh2A)
 
 
 
