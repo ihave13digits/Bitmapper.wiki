@@ -25,4 +25,4 @@
 > Thin smoke will become Smoke, Thick Smoke, or Air depending on it's neighboring tiles
 
 
-[![Compressed Air](https://img.youtube.com/vi/6JRwSe4fh2A/maxresdefault.jpg)](https://youtu.be/6JRwSe4fh2A)
+[![Compressed Air](https://img.youtube.com/vi/6JRwSe4fh2A/default.jpg)](https://youtu.be/6JRwSe4fh2A)
