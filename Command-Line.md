@@ -68,3 +68,5 @@
 ### toggle
 
 * creative
+* grid
+* mouse
