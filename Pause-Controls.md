@@ -15,3 +15,4 @@
 * Left Click - Use Hotbar Selection
 * Mouse Wheel - Scroll Hotbar
 * Ctrl+V - Paste Blueprint
+* Shift - XRay Vision
