@@ -23,3 +23,5 @@
 ## Tungsten
 
 ## Uranium
+
+> Uranium likes to decay, and turns Air around it into Radon, with a small chance of reverting back into Uranium Ore.
