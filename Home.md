@@ -18,4 +18,6 @@ Welcome to the Bitmapper wiki!
 
 ## [Dimensions](https://github.com/ihave13digits/Bitmapper/wiki/Dimensions)
 
+## [Seasons](https://github.com/ihave13digits/Bitmapper/wiki/Seasons)
+
 ## [Discord](https://discord.gg/e8D6EGaxnW)
